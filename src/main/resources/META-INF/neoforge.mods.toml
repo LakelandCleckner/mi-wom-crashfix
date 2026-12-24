@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="mi_wom_crashfix"
+version="1.0.0"
+displayName="MI x Weapons of Miracles Crash Fix"
+authors="LakelandCleckner"
+displayURL="https://github.com/LakelandCleckner/mi-wom-crashfix"
+description='''Stops Modern Industrialization / Extended Industrialization drills and chainsaws from crashing the game when Weapons of Miracles (or another mod) asks for their enchantments. Put it on both client and server.'''
+
+[[mixins]]
+config="mi_wom_crashfix.mixins.json"
+
+[[dependencies.mi_wom_crashfix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"

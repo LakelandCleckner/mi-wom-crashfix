@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.lakelandcleckner.miwomfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ToolEnchantFixMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
